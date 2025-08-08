@@ -1,0 +1,17 @@
+['daisy', 'dandelion', 'roses', 'sunflowers', 'tulips']
+[[ 99  16  14   5   5]
+ [ 20 125   5  16   4]
+ [  7   6  82   5  24]
+ [  4   3   0 124   6]
+ [ 10  12  29   4 109]]
+              precision    recall  f1-score   support
+
+       daisy       0.71      0.71      0.71       139
+   dandelion       0.77      0.74      0.75       170
+       roses       0.63      0.66      0.65       124
+  sunflowers       0.81      0.91      0.85       137
+      tulips       0.74      0.66      0.70       164
+
+    accuracy                           0.73       734
+   macro avg       0.73      0.74      0.73       734
+weighted avg       0.73      0.73      0.73       734
